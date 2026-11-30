@@ -1,0 +1,6 @@
+{
+  "name": "Occazia.pk",
+  "description": "Every Occasion, Sorted. Pakistan's all-in-one occasion planning and booking request platform, launching in Quetta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
